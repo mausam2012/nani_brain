@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap');
+
+:root {
+  --bg-deep: #1a1a2e;
+  --bg-card: #22223a;
+  --bg-card-hover: #2a2a48;
+  --bg-surface: #16162a;
+  --text-primary: #e8e6f0;
+  --text-secondary: #a8a6b8;
+  --text-muted: #6e6c80;
+  --accent-green: #6ee7b7;
+  --accent-blue: #93c5fd;
+  --accent-yellow: #fbbf24;
+  --accent-pink: #f9a8d4;
+  --accent-purple: #a78bfa;
+  --accent-orange: #fdba74;
+  --gradient-main: linear-gradient(135deg, #a78bfa 0%, #6ee7b7 50%, #fbbf24 100%);
+  --gradient-warm: linear-gradient(135deg, #f9a8d4 0%, #fbbf24 100%);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --shadow-card: 0 4px 24px rgba(0,0,0,0.25);
+  --shadow-glow: 0 0 30px rgba(167,139,250,0.15);
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+#root { min-height: 100vh; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-surface); }
+::-webkit-scrollbar-thumb { background: var(--bg-card-hover); border-radius: 4px; }
+
+button {
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.gradient-text {
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
